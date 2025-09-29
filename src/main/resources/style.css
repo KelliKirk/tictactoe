@@ -1,0 +1,56 @@
+/* Root styling for dark background */
+.root {
+    -fx-background-color: #0a0a0a;
+}
+
+/* BorderPane styling */
+.border-pane {
+    -fx-background-color: #0a0a0a;
+}
+
+/* Status label at the top */
+.label {
+    -fx-text-fill: #00d4ff;
+    -fx-font-size: 24px;
+    -fx-font-family: "Monospaced";
+    -fx-effect: dropshadow(gaussian, #00d4ff, 10, 0.7, 0, 0);
+}
+
+/* GridPane styling */
+.grid-pane {
+    -fx-background-color: #0a0a0a;
+    -fx-hgap: 10;
+    -fx-vgap: 10;
+}
+
+/* Button styling */
+.button {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #00d4ff;
+    -fx-border-width: 2px;
+    -fx-text-fill: #00d4ff;
+    -fx-font-size: 40px;
+    -fx-font-family: "Monospaced";
+    -fx-effect: dropshadow(gaussian, #00d4ff, 8, 0.5, 0, 0);
+}
+
+/* Button hover effect */
+.button:hover {
+    -fx-background-color: #2a2a2a;
+    -fx-border-color: #00ffff;
+    -fx-effect: dropshadow(gaussian, #00ffff, 15, 0.8, 0, 0);
+}
+
+/* Button pressed effect */
+.button:pressed {
+    -fx-background-color: #0a0a0a;
+    -fx-border-color: #0099cc;
+}
+
+/* Button with text (already played) */
+.button:disabled {
+    -fx-opacity: 1.0;
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #00d4ff;
+    -fx-text-fill: #00d4ff;
+}
